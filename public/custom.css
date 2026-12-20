@@ -1,0 +1,8 @@
+/* Resize the Chainlit header & welcome screen logo */
+img[alt="logo"],
+img[src*="/logo"] {
+    height: 64px !important;
+    max-height: 64px !important;
+    width: auto !important;
+    object-fit: contain;
+}
