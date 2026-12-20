@@ -1,0 +1,20 @@
+# Secrets & environment variables (NEVER push API keys)
+.env
+
+# Large medical PDFs & local ChromaDB index
+data/*.pdf
+vectorstore/
+
+# Python cache & virtual environments
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Chainlit runtime cache
+.files/
+.chainlit/translations/
+
+# OS files
+Thumbs.db
+.DS_Store
